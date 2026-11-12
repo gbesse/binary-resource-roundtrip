@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binary-resource-roundtrip"
+version = "0.1.0a1"
+description = "FR: Préserver les octets de ressources binaires MCP | EN: Preserve MCP binary resource bytes | ES: Preservar bytes de recursos binarios MCP"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+binary-resource-roundtrip = "binary_resource_roundtrip.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["binary_resource_roundtrip*"]
