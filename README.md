@@ -82,3 +82,12 @@ FR : [jsonrpc-notification-fence](https://github.com/gbesse/jsonrpc-notification
 EN: [jsonrpc-notification-fence](https://github.com/gbesse/jsonrpc-notification-fence) is a different portfolio diagnostic. Here: Preserve MCP binary resource bytes. Scope comparison only, no affiliation or superiority benchmark.
 
 ES: [jsonrpc-notification-fence](https://github.com/gbesse/jsonrpc-notification-fence) es otro diagnóstico del portafolio. Aquí: Preservar bytes de recursos binarios MCP. Comparación de alcance, sin afiliación ni benchmark de superioridad.
+
+
+## Mise à jour / Update / Actualización
+
+Les paramètres MIME et la casse n’empêchent plus la restitution du JSON UTF-8 comme texte.
+
+Recognize JSON media types with parameters and mixed case. Preserve the supplied MIME label.
+
+Reconocer tipos JSON con parámetros y mayúsculas. Se conserva la etiqueta MIME proporcionada.
