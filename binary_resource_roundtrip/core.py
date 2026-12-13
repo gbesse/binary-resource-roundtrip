@@ -5,7 +5,8 @@ def run(data):
  if not isinstance(encoded,str)or len(encoded)>1000000:raise ValueError('size')
  try:raw=base64.b64decode(encoded,validate=True)
  except Exception as e:raise ValueError('base64')from e
- textual=mime.startswith('text/')or mime=='application/json'
+ media_type = mime.partition(';')[0].strip().lower()
+ textual = media_type.startswith('text/') or media_type == 'application/json'
  if textual:
   try:text=raw.decode('utf8')
   except UnicodeError as e:raise ValueError('invalid_text')from e
